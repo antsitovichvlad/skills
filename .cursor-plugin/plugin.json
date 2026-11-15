@@ -1,0 +1,11 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "Personal agent skills catalog",
+  "author": {
+    "name": "Vlad"
+  },
+  "repository": "https://github.com/antsitovichvlad/skills",
+  "license": "MIT",
+  "keywords": ["agent-skills", "skills", "cursor"]
+}

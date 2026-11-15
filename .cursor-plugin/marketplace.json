@@ -1,0 +1,16 @@
+{
+  "name": "skills",
+  "owner": {
+    "name": "Vlad"
+  },
+  "metadata": {
+    "description": "Personal agent skills catalog"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": ".",
+      "description": "Agent skills for Cursor and other agents that support Agent Skills"
+    }
+  ]
+}
