@@ -2,8 +2,6 @@
 
 Personal agent skills for Cursor and other agents that support [Agent Skills](https://agentskills.io).
 
-This repository is **private**. Install and Cursor import need GitHub access to `antsitovichvlad/skills`.
-
 ## Install with the skills CLI
 
 ```bash
@@ -15,12 +13,6 @@ npx skills add antsitovichvlad/skills --skill do-pr
 
 # Install all skills globally
 npx skills add antsitovichvlad/skills --all -g
-```
-
-If HTTPS clone fails, authenticate GitHub for git (`gh auth setup-git`) or use SSH:
-
-```bash
-npx skills add git@github.com:antsitovichvlad/skills.git --skill do-pr
 ```
 
 ## Install in Cursor
