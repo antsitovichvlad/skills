@@ -28,6 +28,7 @@ The repo includes `.cursor-plugin/marketplace.json` so Cursor can treat it as a 
 | Skill | Description |
 | --- | --- |
 | `do-pr` | Prepare and create a pull request, or write only a local PR description. Explicit approval before commit, push, and PR creation. |
+| `plan-review-loop` | Drafts an implementation plan and runs it through a chain of fresh reviewer subagents until two in a row find nothing blocking. |
 | `review-comment-triage` | Validates review comments against the code, drafts a paste-ready reply, and produces an ordered fix plan. |
 | `successful-app-playbook` | Premium-feel UX, failure-path design, demand validation, launch funnel, and paywall/monetization tactics, with a pre-ship checklist. |
 
@@ -48,6 +49,8 @@ See [AGENTS.md](AGENTS.md) for authoring conventions.
 │   └── plugin.json
 ├── skills/
 │   ├── do-pr/
+│   │   └── SKILL.md
+│   ├── plan-review-loop/
 │   │   └── SKILL.md
 │   ├── review-comment-triage/
 │   │   ├── SKILL.md
